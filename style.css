@@ -1,0 +1,27 @@
+h1 { 
+  font-size:50px;
+  color:purple;
+  background-color:pink;
+}
+  
+h2 {
+  font-size:30px;
+}
+
+.move-text {
+display: inline-block;
+white-space: nowrap;
+animation: move 5s linear infinite;
+}
+
+@keyframes move {
+from { transform: translateX(100%); }
+to { transform: translateX(-100%);}}
+
+
+
+.swag-class {
+  background-color:teal;
+font-size:30px;
+color:lightgrey;
+border:3px solid orange;}
